@@ -1,0 +1,193 @@
+{
+  "explanation_space": "Additive Log-Odds (Prior to Monotonic Probability Calibration)",
+  "evaluated_rows": 1500,
+  "expected_base_value_log_odds": -1.58632,
+  "max_additivity_error_across_rows": 4.8e-07,
+  "feature_importance_ranking": [
+    {
+      "rank": 1,
+      "feature": "PAY_1",
+      "mean_abs_shap_log_odds": 0.24717
+    },
+    {
+      "rank": 2,
+      "feature": "max_pay_delay_6m",
+      "mean_abs_shap_log_odds": 0.21547
+    },
+    {
+      "rank": 3,
+      "feature": "cluster_prob_0",
+      "mean_abs_shap_log_odds": 0.14396
+    },
+    {
+      "rank": 4,
+      "feature": "BILL_AMT1",
+      "mean_abs_shap_log_odds": 0.12887
+    },
+    {
+      "rank": 5,
+      "feature": "delinq_month_count",
+      "mean_abs_shap_log_odds": 0.10948
+    },
+    {
+      "rank": 6,
+      "feature": "pay_to_bill_min_5m",
+      "mean_abs_shap_log_odds": 0.10731
+    },
+    {
+      "rank": 7,
+      "feature": "PAY_AMT2",
+      "mean_abs_shap_log_odds": 0.09989
+    },
+    {
+      "rank": 8,
+      "feature": "LIMIT_BAL",
+      "mean_abs_shap_log_odds": 0.08677
+    },
+    {
+      "rank": 9,
+      "feature": "cluster_prob_2",
+      "mean_abs_shap_log_odds": 0.08011
+    },
+    {
+      "rank": 10,
+      "feature": "util_latest",
+      "mean_abs_shap_log_odds": 0.06585
+    },
+    {
+      "rank": 11,
+      "feature": "PAY_AMT3",
+      "mean_abs_shap_log_odds": 0.06464
+    },
+    {
+      "rank": 12,
+      "feature": "PAY_AMT6",
+      "mean_abs_shap_log_odds": 0.06226
+    },
+    {
+      "rank": 13,
+      "feature": "util_max_6m",
+      "mean_abs_shap_log_odds": 0.0621
+    },
+    {
+      "rank": 14,
+      "feature": "AGE",
+      "mean_abs_shap_log_odds": 0.05595
+    },
+    {
+      "rank": 15,
+      "feature": "util_mean_6m",
+      "mean_abs_shap_log_odds": 0.05391
+    },
+    {
+      "rank": 16,
+      "feature": "PAY_AMT1",
+      "mean_abs_shap_log_odds": 0.05066
+    },
+    {
+      "rank": 17,
+      "feature": "BILL_AMT2",
+      "mean_abs_shap_log_odds": 0.04815
+    },
+    {
+      "rank": 18,
+      "feature": "PAY_AMT4",
+      "mean_abs_shap_log_odds": 0.04477
+    },
+    {
+      "rank": 19,
+      "feature": "pay_to_bill_mean_5m",
+      "mean_abs_shap_log_odds": 0.04455
+    },
+    {
+      "rank": 20,
+      "feature": "cluster_prob_1",
+      "mean_abs_shap_log_odds": 0.04145
+    },
+    {
+      "rank": 21,
+      "feature": "BILL_AMT5",
+      "mean_abs_shap_log_odds": 0.03501
+    },
+    {
+      "rank": 22,
+      "feature": "EDUCATION",
+      "mean_abs_shap_log_odds": 0.02756
+    },
+    {
+      "rank": 23,
+      "feature": "util_slope_6m",
+      "mean_abs_shap_log_odds": 0.0241
+    },
+    {
+      "rank": 24,
+      "feature": "BILL_AMT3",
+      "mean_abs_shap_log_odds": 0.02198
+    },
+    {
+      "rank": 25,
+      "feature": "BILL_AMT4",
+      "mean_abs_shap_log_odds": 0.02093
+    },
+    {
+      "rank": 26,
+      "feature": "PAY_AMT5",
+      "mean_abs_shap_log_odds": 0.01923
+    },
+    {
+      "rank": 27,
+      "feature": "cluster_prob_3",
+      "mean_abs_shap_log_odds": 0.01653
+    },
+    {
+      "rank": 28,
+      "feature": "PAY_2",
+      "mean_abs_shap_log_odds": 0.01455
+    },
+    {
+      "rank": 29,
+      "feature": "BILL_AMT6",
+      "mean_abs_shap_log_odds": 0.01408
+    },
+    {
+      "rank": 30,
+      "feature": "PAY_6",
+      "mean_abs_shap_log_odds": 0.00793
+    },
+    {
+      "rank": 31,
+      "feature": "bill_slope_6m",
+      "mean_abs_shap_log_odds": 0.00727
+    },
+    {
+      "rank": 32,
+      "feature": "delinq_streak_latest",
+      "mean_abs_shap_log_odds": 0.00671
+    },
+    {
+      "rank": 33,
+      "feature": "PAY_5",
+      "mean_abs_shap_log_odds": 0.00368
+    },
+    {
+      "rank": 34,
+      "feature": "overlimit_month_count",
+      "mean_abs_shap_log_odds": 0.00302
+    },
+    {
+      "rank": 35,
+      "feature": "PAY_4",
+      "mean_abs_shap_log_odds": 0.00225
+    },
+    {
+      "rank": 36,
+      "feature": "PAY_3",
+      "mean_abs_shap_log_odds": 0.00102
+    },
+    {
+      "rank": 37,
+      "feature": "cluster_id",
+      "mean_abs_shap_log_odds": 0.00081
+    }
+  ]
+}

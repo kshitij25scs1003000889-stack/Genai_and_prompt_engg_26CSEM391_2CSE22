@@ -1,0 +1,188 @@
+{
+  "step": "Step 4 - 3x3 Supervised Ablation Study & Post-Hoc Probability Calibration",
+  "seed": 42,
+  "fairness_policy_locked": "Option 2: SEX & MARRIAGE excluded from classifier splits",
+  "ablation_grid_9_runs": [
+    {
+      "feature_stage": "Stage_A_Raw_23",
+      "feature_count": 21,
+      "model_family": "LogisticRegression_L2",
+      "validation_metrics_uncalibrated": {
+        "roc_auc": 0.7324,
+        "pr_auc": 0.5178,
+        "f1_score": 0.5319,
+        "brier_score": 0.1435,
+        "threshold_used": 0.29
+      }
+    },
+    {
+      "feature_stage": "Stage_A_Raw_23",
+      "feature_count": 21,
+      "model_family": "LightGBM",
+      "validation_metrics_uncalibrated": {
+        "roc_auc": 0.7826,
+        "pr_auc": 0.5678,
+        "f1_score": 0.5494,
+        "brier_score": 0.1326,
+        "threshold_used": 0.28
+      }
+    },
+    {
+      "feature_stage": "Stage_A_Raw_23",
+      "feature_count": 21,
+      "model_family": "XGBoost",
+      "validation_metrics_uncalibrated": {
+        "roc_auc": 0.7821,
+        "pr_auc": 0.568,
+        "f1_score": 0.5538,
+        "brier_score": 0.1326,
+        "threshold_used": 0.29
+      }
+    },
+    {
+      "feature_stage": "Stage_B_Raw_Plus_M1_34",
+      "feature_count": 32,
+      "model_family": "LogisticRegression_L2",
+      "validation_metrics_uncalibrated": {
+        "roc_auc": 0.7546,
+        "pr_auc": 0.5285,
+        "f1_score": 0.5432,
+        "brier_score": 0.1388,
+        "threshold_used": 0.335
+      }
+    },
+    {
+      "feature_stage": "Stage_B_Raw_Plus_M1_34",
+      "feature_count": 32,
+      "model_family": "LightGBM",
+      "validation_metrics_uncalibrated": {
+        "roc_auc": 0.7863,
+        "pr_auc": 0.5788,
+        "f1_score": 0.5552,
+        "brier_score": 0.1321,
+        "threshold_used": 0.305
+      }
+    },
+    {
+      "feature_stage": "Stage_B_Raw_Plus_M1_34",
+      "feature_count": 32,
+      "model_family": "XGBoost",
+      "validation_metrics_uncalibrated": {
+        "roc_auc": 0.7853,
+        "pr_auc": 0.5727,
+        "f1_score": 0.552,
+        "brier_score": 0.1324,
+        "threshold_used": 0.285
+      }
+    },
+    {
+      "feature_stage": "Stage_C_Full_M1_M2",
+      "feature_count": 37,
+      "model_family": "LogisticRegression_L2",
+      "validation_metrics_uncalibrated": {
+        "roc_auc": 0.7555,
+        "pr_auc": 0.5265,
+        "f1_score": 0.5416,
+        "brier_score": 0.1388,
+        "threshold_used": 0.315
+      }
+    },
+    {
+      "feature_stage": "Stage_C_Full_M1_M2",
+      "feature_count": 37,
+      "model_family": "LightGBM",
+      "validation_metrics_uncalibrated": {
+        "roc_auc": 0.7862,
+        "pr_auc": 0.5779,
+        "f1_score": 0.5521,
+        "brier_score": 0.1322,
+        "threshold_used": 0.325
+      }
+    },
+    {
+      "feature_stage": "Stage_C_Full_M1_M2",
+      "feature_count": 37,
+      "model_family": "XGBoost",
+      "validation_metrics_uncalibrated": {
+        "roc_auc": 0.7844,
+        "pr_auc": 0.5709,
+        "f1_score": 0.5499,
+        "brier_score": 0.1327,
+        "threshold_used": 0.285
+      }
+    }
+  ],
+  "selected_production_pipeline": {
+    "winning_model_family": "LightGBM",
+    "feature_stage": "Stage_C_Full_M1_M2",
+    "fairness_policy": "Option 2 (SEX and MARRIAGE excluded from active classifier splits)",
+    "feature_count": 37,
+    "feature_cols": [
+      "LIMIT_BAL",
+      "EDUCATION",
+      "AGE",
+      "PAY_1",
+      "PAY_2",
+      "PAY_3",
+      "PAY_4",
+      "PAY_5",
+      "PAY_6",
+      "BILL_AMT1",
+      "BILL_AMT2",
+      "BILL_AMT3",
+      "BILL_AMT4",
+      "BILL_AMT5",
+      "BILL_AMT6",
+      "PAY_AMT1",
+      "PAY_AMT2",
+      "PAY_AMT3",
+      "PAY_AMT4",
+      "PAY_AMT5",
+      "PAY_AMT6",
+      "util_mean_6m",
+      "util_max_6m",
+      "util_latest",
+      "util_slope_6m",
+      "bill_slope_6m",
+      "pay_to_bill_mean_5m",
+      "pay_to_bill_min_5m",
+      "overlimit_month_count",
+      "delinq_month_count",
+      "max_pay_delay_6m",
+      "delinq_streak_latest",
+      "cluster_id",
+      "cluster_prob_0",
+      "cluster_prob_1",
+      "cluster_prob_2",
+      "cluster_prob_3"
+    ],
+    "calibration_summary": {
+      "validation_brier_uncalibrated": 0.13225,
+      "validation_brier_platt_sigmoid": 0.13223,
+      "validation_brier_isotonic": 0.13028,
+      "selected_calibration_method": "isotonic",
+      "selected_validation_brier": 0.13028,
+      "platt_parameters": {
+        "a": 0.98351,
+        "b": -0.03535
+      },
+      "optimal_validation_f1_threshold": 0.255,
+      "optimal_validation_f1_score": 0.5529
+    },
+    "optimal_threshold": 0.255,
+    "validation_calibrated_metrics": {
+      "roc_auc": 0.7906,
+      "pr_auc": 0.5647,
+      "f1_score": 0.5529,
+      "brier_score": 0.1303,
+      "threshold_used": 0.255
+    },
+    "test_calibrated_metrics": {
+      "roc_auc": 0.7931,
+      "pr_auc": 0.56,
+      "f1_score": 0.5594,
+      "brier_score": 0.1309,
+      "threshold_used": 0.255
+    }
+  }
+}

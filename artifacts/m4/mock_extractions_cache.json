@@ -1,0 +1,2090 @@
+{
+  "b5f3828d4cd94be7ec1c3bf704c44e2d2afb0d52437c62623ec6a26ddb26b0c5": {
+    "source": "live_gemini_cached",
+    "model_id": "gemini-flash-lite-latest",
+    "statement": {
+      "account_id": 1293,
+      "credit_limit_ntd": 200000.0,
+      "borrower_profile": {
+        "SEX": 2,
+        "EDUCATION": 2,
+        "MARRIAGE": 1,
+        "AGE": 34
+      },
+      "monthly_rows": [
+        {
+          "statement_month": "2005-04",
+          "activity_status": "PAID_IN_FULL",
+          "months_past_due": 0,
+          "billed_amount_ntd": 36870.0,
+          "payment_received_ntd": 1049.0
+        },
+        {
+          "statement_month": "2005-05",
+          "activity_status": "PAID_IN_FULL",
+          "months_past_due": 0,
+          "billed_amount_ntd": 9815.0,
+          "payment_received_ntd": 40063.0
+        },
+        {
+          "statement_month": "2005-06",
+          "activity_status": "PAID_IN_FULL",
+          "months_past_due": 0,
+          "billed_amount_ntd": 668.0,
+          "payment_received_ntd": 9852.0
+        },
+        {
+          "statement_month": "2005-07",
+          "activity_status": "PAID_IN_FULL",
+          "months_past_due": 0,
+          "billed_amount_ntd": 998.0,
+          "payment_received_ntd": 670.0
+        },
+        {
+          "statement_month": "2005-08",
+          "activity_status": "PAID_IN_FULL",
+          "months_past_due": 0,
+          "billed_amount_ntd": 758.0,
+          "payment_received_ntd": 1000.0
+        },
+        {
+          "statement_month": "2005-09",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 1,
+          "billed_amount_ntd": -2.0,
+          "payment_received_ntd": 760.0
+        }
+      ]
+    }
+  },
+  "5984b82d7a447d374058f13d712ebb3bf46f35387dd4863ffb97e7a25e543c58": {
+    "source": "live_gemini_cached",
+    "model_id": "gemini-flash-lite-latest",
+    "statement": {
+      "account_id": 2434,
+      "credit_limit_ntd": 100000.0,
+      "borrower_profile": {
+        "SEX": 2,
+        "EDUCATION": 1,
+        "MARRIAGE": 2,
+        "AGE": 36
+      },
+      "monthly_rows": [
+        {
+          "statement_month": "2005-04",
+          "activity_status": "NO_CONSUMPTION",
+          "months_past_due": 0,
+          "billed_amount_ntd": 0.0,
+          "payment_received_ntd": 0.0
+        },
+        {
+          "statement_month": "2005-05",
+          "activity_status": "NO_CONSUMPTION",
+          "months_past_due": 0,
+          "billed_amount_ntd": 0.0,
+          "payment_received_ntd": 0.0
+        },
+        {
+          "statement_month": "2005-06",
+          "activity_status": "NO_CONSUMPTION",
+          "months_past_due": 0,
+          "billed_amount_ntd": 0.0,
+          "payment_received_ntd": 7600.0
+        },
+        {
+          "statement_month": "2005-07",
+          "activity_status": "PAID_IN_FULL",
+          "months_past_due": 0,
+          "billed_amount_ntd": 0.0,
+          "payment_received_ntd": 0.0
+        },
+        {
+          "statement_month": "2005-08",
+          "activity_status": "PAID_IN_FULL",
+          "months_past_due": 0,
+          "billed_amount_ntd": 780.0,
+          "payment_received_ntd": 0.0
+        },
+        {
+          "statement_month": "2005-09",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 1,
+          "billed_amount_ntd": 0.0,
+          "payment_received_ntd": 780.0
+        }
+      ]
+    }
+  },
+  "4381bcbbc75cb7bd5a858ee907a30a17866ebd837758e0a7575794d6fa035a77": {
+    "source": "live_gemini_cached",
+    "model_id": "gemini-flash-lite-latest",
+    "statement": {
+      "account_id": 3265,
+      "credit_limit_ntd": 20000.0,
+      "borrower_profile": {
+        "SEX": 1,
+        "EDUCATION": 2,
+        "MARRIAGE": 1,
+        "AGE": 62
+      },
+      "monthly_rows": [
+        {
+          "statement_month": "2005-04",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 0.0,
+          "payment_received_ntd": 0.0
+        },
+        {
+          "statement_month": "2005-05",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 11731.0,
+          "payment_received_ntd": 0.0
+        },
+        {
+          "statement_month": "2005-06",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 19402.0,
+          "payment_received_ntd": 627.0
+        },
+        {
+          "statement_month": "2005-07",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 19343.0,
+          "payment_received_ntd": 682.0
+        },
+        {
+          "statement_month": "2005-08",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 18740.0,
+          "payment_received_ntd": 1367.0
+        },
+        {
+          "statement_month": "2005-09",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 2,
+          "billed_amount_ntd": 17870.0,
+          "payment_received_ntd": 1462.0
+        }
+      ]
+    }
+  },
+  "7b4ba7af08a61674e6f7c398f02e2e7bd047f6e772ab04bb145291746dcd3254": {
+    "source": "pre_cached_manifest_fallback",
+    "pdf_filename": "statement_ID_04099.pdf",
+    "statement": {
+      "account_id": 4099,
+      "credit_limit_ntd": 60000.0,
+      "borrower_profile": {
+        "SEX": 2,
+        "EDUCATION": 2,
+        "MARRIAGE": 1,
+        "AGE": 49
+      },
+      "monthly_rows": [
+        {
+          "statement_month": "2005-04",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 29512.0,
+          "payment_received_ntd": 3554.0
+        },
+        {
+          "statement_month": "2005-05",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 2,
+          "billed_amount_ntd": 31277.0,
+          "payment_received_ntd": 1092.0
+        },
+        {
+          "statement_month": "2005-06",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 32792.0,
+          "payment_received_ntd": 0.0
+        },
+        {
+          "statement_month": "2005-07",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 32091.0,
+          "payment_received_ntd": 2378.0
+        },
+        {
+          "statement_month": "2005-08",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 57227.0,
+          "payment_received_ntd": 1791.0
+        },
+        {
+          "statement_month": "2005-09",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 2,
+          "billed_amount_ntd": 61093.0,
+          "payment_received_ntd": 1739.0
+        }
+      ]
+    }
+  },
+  "35e81d2a7c78cf6a1cea2abd2acf78a090f17d0a577e4a13cccc1d897bab5c06": {
+    "source": "live_gemini_cached",
+    "model_id": "gemini-flash-lite-latest",
+    "statement": {
+      "account_id": 4544,
+      "credit_limit_ntd": 50000.0,
+      "borrower_profile": {
+        "SEX": 2,
+        "EDUCATION": 1,
+        "MARRIAGE": 2,
+        "AGE": 26
+      },
+      "monthly_rows": [
+        {
+          "statement_month": "2005-04",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 40992.0,
+          "payment_received_ntd": 2300.0
+        },
+        {
+          "statement_month": "2005-05",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 40187.0,
+          "payment_received_ntd": 1474.0
+        },
+        {
+          "statement_month": "2005-06",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 39475.0,
+          "payment_received_ntd": 1500.0
+        },
+        {
+          "statement_month": "2005-07",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 38859.0,
+          "payment_received_ntd": 1562.0
+        },
+        {
+          "statement_month": "2005-08",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 2,
+          "billed_amount_ntd": 42226.0,
+          "payment_received_ntd": 1962.0
+        },
+        {
+          "statement_month": "2005-09",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 1,
+          "billed_amount_ntd": 42207.0,
+          "payment_received_ntd": 2200.0
+        }
+      ]
+    }
+  },
+  "717575e9c4778d99d8db3106275e07be1f02b01084fd7c29315e56058d7e88bc": {
+    "source": "pre_cached_manifest_fallback",
+    "pdf_filename": "statement_ID_04961.pdf",
+    "statement": {
+      "account_id": 4961,
+      "credit_limit_ntd": 210000.0,
+      "borrower_profile": {
+        "SEX": 2,
+        "EDUCATION": 1,
+        "MARRIAGE": 1,
+        "AGE": 34
+      },
+      "monthly_rows": [
+        {
+          "statement_month": "2005-04",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 91173.0,
+          "payment_received_ntd": 3500.0
+        },
+        {
+          "statement_month": "2005-05",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 95854.0,
+          "payment_received_ntd": 3532.0
+        },
+        {
+          "statement_month": "2005-06",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 116351.0,
+          "payment_received_ntd": 4500.0
+        },
+        {
+          "statement_month": "2005-07",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 165356.0,
+          "payment_received_ntd": 10079.0
+        },
+        {
+          "statement_month": "2005-08",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 195025.0,
+          "payment_received_ntd": 7000.0
+        },
+        {
+          "statement_month": "2005-09",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 200239.0,
+          "payment_received_ntd": 9510.0
+        }
+      ]
+    }
+  },
+  "c8aa098cc09ac57934a18084fed43cff7307e51fc1f6f5cacc8da5d1fd8a197a": {
+    "source": "pre_cached_manifest_fallback",
+    "pdf_filename": "statement_ID_07169.pdf",
+    "statement": {
+      "account_id": 7169,
+      "credit_limit_ntd": 30000.0,
+      "borrower_profile": {
+        "SEX": 1,
+        "EDUCATION": 2,
+        "MARRIAGE": 2,
+        "AGE": 29
+      },
+      "monthly_rows": [
+        {
+          "statement_month": "2005-04",
+          "activity_status": "NO_CONSUMPTION",
+          "months_past_due": 0,
+          "billed_amount_ntd": 0.0,
+          "payment_received_ntd": 0.0
+        },
+        {
+          "statement_month": "2005-05",
+          "activity_status": "NO_CONSUMPTION",
+          "months_past_due": 0,
+          "billed_amount_ntd": 0.0,
+          "payment_received_ntd": 0.0
+        },
+        {
+          "statement_month": "2005-06",
+          "activity_status": "NO_CONSUMPTION",
+          "months_past_due": 0,
+          "billed_amount_ntd": 0.0,
+          "payment_received_ntd": 0.0
+        },
+        {
+          "statement_month": "2005-07",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 0.0,
+          "payment_received_ntd": 0.0
+        },
+        {
+          "statement_month": "2005-08",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 28785.0,
+          "payment_received_ntd": 0.0
+        },
+        {
+          "statement_month": "2005-09",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 2,
+          "billed_amount_ntd": 28603.0,
+          "payment_received_ntd": 1000.0
+        }
+      ]
+    }
+  },
+  "5c481f9be07e111b8b118fdacf5aaf0828bbca2455c8dd4873bdea0ad45ebd11": {
+    "source": "pre_cached_manifest_fallback",
+    "pdf_filename": "statement_ID_09358.pdf",
+    "statement": {
+      "account_id": 9358,
+      "credit_limit_ntd": 360000.0,
+      "borrower_profile": {
+        "SEX": 2,
+        "EDUCATION": 1,
+        "MARRIAGE": 2,
+        "AGE": 33
+      },
+      "monthly_rows": [
+        {
+          "statement_month": "2005-04",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 550.0,
+          "payment_received_ntd": 2500.0
+        },
+        {
+          "statement_month": "2005-05",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 22279.0,
+          "payment_received_ntd": 550.0
+        },
+        {
+          "statement_month": "2005-06",
+          "activity_status": "PAID_IN_FULL",
+          "months_past_due": 0,
+          "billed_amount_ntd": 26292.0,
+          "payment_received_ntd": 557.0
+        },
+        {
+          "statement_month": "2005-07",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 2,
+          "billed_amount_ntd": 887.0,
+          "payment_received_ntd": 26514.0
+        },
+        {
+          "statement_month": "2005-08",
+          "activity_status": "PAID_IN_FULL",
+          "months_past_due": 0,
+          "billed_amount_ntd": 883.0,
+          "payment_received_ntd": 4.0
+        },
+        {
+          "statement_month": "2005-09",
+          "activity_status": "NO_CONSUMPTION",
+          "months_past_due": 0,
+          "billed_amount_ntd": 0.0,
+          "payment_received_ntd": 883.0
+        }
+      ]
+    }
+  },
+  "b89bc3d0e116e816efb7d21e1f3d1f2f30400735a5614d49a3bf62c843db13b0": {
+    "source": "live_gemini_cached",
+    "model_id": "gemini-flash-lite-latest",
+    "statement": {
+      "account_id": 9660,
+      "credit_limit_ntd": 140000.0,
+      "borrower_profile": {
+        "SEX": 2,
+        "EDUCATION": 1,
+        "MARRIAGE": 2,
+        "AGE": 29
+      },
+      "monthly_rows": [
+        {
+          "statement_month": "2005-04",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 97063.0,
+          "payment_received_ntd": 4383.0
+        },
+        {
+          "statement_month": "2005-05",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 95368.0,
+          "payment_received_ntd": 3333.0
+        },
+        {
+          "statement_month": "2005-06",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 93261.0,
+          "payment_received_ntd": 3512.0
+        },
+        {
+          "statement_month": "2005-07",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 137377.0,
+          "payment_received_ntd": 3242.0
+        },
+        {
+          "statement_month": "2005-08",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 2,
+          "billed_amount_ntd": 141289.0,
+          "payment_received_ntd": 5547.0
+        },
+        {
+          "statement_month": "2005-09",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 1,
+          "billed_amount_ntd": 144922.0,
+          "payment_received_ntd": 17.0
+        }
+      ]
+    }
+  },
+  "517790c40ac471887630979741969553f76f4b7589ac0d7df8cd4c3392126e97": {
+    "source": "pre_cached_manifest_fallback",
+    "pdf_filename": "statement_ID_10806.pdf",
+    "statement": {
+      "account_id": 10806,
+      "credit_limit_ntd": 270000.0,
+      "borrower_profile": {
+        "SEX": 2,
+        "EDUCATION": 1,
+        "MARRIAGE": 2,
+        "AGE": 29
+      },
+      "monthly_rows": [
+        {
+          "statement_month": "2005-04",
+          "activity_status": "PAID_IN_FULL",
+          "months_past_due": 0,
+          "billed_amount_ntd": 2460.0,
+          "payment_received_ntd": 0.0
+        },
+        {
+          "statement_month": "2005-05",
+          "activity_status": "PAID_IN_FULL",
+          "months_past_due": 0,
+          "billed_amount_ntd": 9486.0,
+          "payment_received_ntd": 2460.0
+        },
+        {
+          "statement_month": "2005-06",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 12674.0,
+          "payment_received_ntd": 9486.0
+        },
+        {
+          "statement_month": "2005-07",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 24812.0,
+          "payment_received_ntd": 3900.0
+        },
+        {
+          "statement_month": "2005-08",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 20865.0,
+          "payment_received_ntd": 5000.0
+        },
+        {
+          "statement_month": "2005-09",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 14728.0,
+          "payment_received_ntd": 10000.0
+        }
+      ]
+    }
+  },
+  "1c2175281ff32e11ff4cb362e8c7eff0162190bc7b27a0e6a7326aa728d489d6": {
+    "source": "pre_cached_manifest_fallback",
+    "pdf_filename": "statement_ID_11783.pdf",
+    "statement": {
+      "account_id": 11783,
+      "credit_limit_ntd": 450000.0,
+      "borrower_profile": {
+        "SEX": 1,
+        "EDUCATION": 1,
+        "MARRIAGE": 1,
+        "AGE": 44
+      },
+      "monthly_rows": [
+        {
+          "statement_month": "2005-04",
+          "activity_status": "NO_CONSUMPTION",
+          "months_past_due": 0,
+          "billed_amount_ntd": 6361.0,
+          "payment_received_ntd": 6447.0
+        },
+        {
+          "statement_month": "2005-05",
+          "activity_status": "NO_CONSUMPTION",
+          "months_past_due": 0,
+          "billed_amount_ntd": 9695.0,
+          "payment_received_ntd": 6361.0
+        },
+        {
+          "statement_month": "2005-06",
+          "activity_status": "NO_CONSUMPTION",
+          "months_past_due": 0,
+          "billed_amount_ntd": 20916.0,
+          "payment_received_ntd": 9695.0
+        },
+        {
+          "statement_month": "2005-07",
+          "activity_status": "NO_CONSUMPTION",
+          "months_past_due": 0,
+          "billed_amount_ntd": 4700.0,
+          "payment_received_ntd": 20916.0
+        },
+        {
+          "statement_month": "2005-08",
+          "activity_status": "NO_CONSUMPTION",
+          "months_past_due": 0,
+          "billed_amount_ntd": 3417.0,
+          "payment_received_ntd": 4700.0
+        },
+        {
+          "statement_month": "2005-09",
+          "activity_status": "NO_CONSUMPTION",
+          "months_past_due": 0,
+          "billed_amount_ntd": 32000.0,
+          "payment_received_ntd": 3423.0
+        }
+      ]
+    }
+  },
+  "ded4dd65fb9db53776bc35e3e403455c903bfc6fc7ea796ed5254fd434f082cd": {
+    "source": "pre_cached_manifest_fallback",
+    "pdf_filename": "statement_ID_12298.pdf",
+    "statement": {
+      "account_id": 12298,
+      "credit_limit_ntd": 100000.0,
+      "borrower_profile": {
+        "SEX": 2,
+        "EDUCATION": 1,
+        "MARRIAGE": 2,
+        "AGE": 22
+      },
+      "monthly_rows": [
+        {
+          "statement_month": "2005-04",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 7594.0,
+          "payment_received_ntd": 432.0
+        },
+        {
+          "statement_month": "2005-05",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 2,
+          "billed_amount_ntd": 39696.0,
+          "payment_received_ntd": 300.0
+        },
+        {
+          "statement_month": "2005-06",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 39867.0,
+          "payment_received_ntd": 96.0
+        },
+        {
+          "statement_month": "2005-07",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 39185.0,
+          "payment_received_ntd": 1500.0
+        },
+        {
+          "statement_month": "2005-08",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 38498.0,
+          "payment_received_ntd": 1888.0
+        },
+        {
+          "statement_month": "2005-09",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 2,
+          "billed_amount_ntd": 36891.0,
+          "payment_received_ntd": 2201.0
+        }
+      ]
+    }
+  },
+  "ecfce9ae97db73025234bf823304da1d808c19a018ef20593fa5274099288ffc": {
+    "source": "pre_cached_manifest_fallback",
+    "pdf_filename": "statement_ID_12460.pdf",
+    "statement": {
+      "account_id": 12460,
+      "credit_limit_ntd": 290000.0,
+      "borrower_profile": {
+        "SEX": 1,
+        "EDUCATION": 2,
+        "MARRIAGE": 2,
+        "AGE": 43
+      },
+      "monthly_rows": [
+        {
+          "statement_month": "2005-04",
+          "activity_status": "PAID_IN_FULL",
+          "months_past_due": 0,
+          "billed_amount_ntd": 0.0,
+          "payment_received_ntd": 1333.0
+        },
+        {
+          "statement_month": "2005-05",
+          "activity_status": "PAID_IN_FULL",
+          "months_past_due": 0,
+          "billed_amount_ntd": 1318.0,
+          "payment_received_ntd": 0.0
+        },
+        {
+          "statement_month": "2005-06",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 3818.0,
+          "payment_received_ntd": 2000.0
+        },
+        {
+          "statement_month": "2005-07",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 58039.0,
+          "payment_received_ntd": 1500.0
+        },
+        {
+          "statement_month": "2005-08",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 111594.0,
+          "payment_received_ntd": 2507.0
+        },
+        {
+          "statement_month": "2005-09",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 124362.0,
+          "payment_received_ntd": 5100.0
+        }
+      ]
+    }
+  },
+  "08f8aa0f3905020d34eb5449e2a8dc29d6454002cb93b4bf5c34f39267fa18a3": {
+    "source": "pre_cached_manifest_fallback",
+    "pdf_filename": "statement_ID_13222.pdf",
+    "statement": {
+      "account_id": 13222,
+      "credit_limit_ntd": 50000.0,
+      "borrower_profile": {
+        "SEX": 1,
+        "EDUCATION": 2,
+        "MARRIAGE": 2,
+        "AGE": 24
+      },
+      "monthly_rows": [
+        {
+          "statement_month": "2005-04",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 2,
+          "billed_amount_ntd": 46275.0,
+          "payment_received_ntd": 2000.0
+        },
+        {
+          "statement_month": "2005-05",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 2,
+          "billed_amount_ntd": 45679.0,
+          "payment_received_ntd": 1500.0
+        },
+        {
+          "statement_month": "2005-06",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 2,
+          "billed_amount_ntd": 44553.0,
+          "payment_received_ntd": 2000.0
+        },
+        {
+          "statement_month": "2005-07",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 2,
+          "billed_amount_ntd": 42368.0,
+          "payment_received_ntd": 3200.0
+        },
+        {
+          "statement_month": "2005-08",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 2,
+          "billed_amount_ntd": 43210.0,
+          "payment_received_ntd": 150.0
+        },
+        {
+          "statement_month": "2005-09",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 1,
+          "billed_amount_ntd": 41974.0,
+          "payment_received_ntd": 2200.0
+        }
+      ]
+    }
+  },
+  "acd3fb95a5f78c7e8c45e01c44c7e345131862c9f256f8a49517913e1d979c0b": {
+    "source": "pre_cached_manifest_fallback",
+    "pdf_filename": "statement_ID_13381.pdf",
+    "statement": {
+      "account_id": 13381,
+      "credit_limit_ntd": 400000.0,
+      "borrower_profile": {
+        "SEX": 2,
+        "EDUCATION": 2,
+        "MARRIAGE": 2,
+        "AGE": 35
+      },
+      "monthly_rows": [
+        {
+          "statement_month": "2005-04",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 211925.0,
+          "payment_received_ntd": 5022.0
+        },
+        {
+          "statement_month": "2005-05",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 210563.0,
+          "payment_received_ntd": 8809.0
+        },
+        {
+          "statement_month": "2005-06",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 213831.0,
+          "payment_received_ntd": 8018.0
+        },
+        {
+          "statement_month": "2005-07",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 223350.0,
+          "payment_received_ntd": 8037.0
+        },
+        {
+          "statement_month": "2005-08",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 222085.0,
+          "payment_received_ntd": 10071.0
+        },
+        {
+          "statement_month": "2005-09",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 109943.0,
+          "payment_received_ntd": 120018.0
+        }
+      ]
+    }
+  },
+  "19b279f7d77e0b637a3a1f58ac0c51a9e06003160e49e4d8697b899123187bf8": {
+    "source": "pre_cached_manifest_fallback",
+    "pdf_filename": "statement_ID_15199.pdf",
+    "statement": {
+      "account_id": 15199,
+      "credit_limit_ntd": 120000.0,
+      "borrower_profile": {
+        "SEX": 2,
+        "EDUCATION": 1,
+        "MARRIAGE": 2,
+        "AGE": 26
+      },
+      "monthly_rows": [
+        {
+          "statement_month": "2005-04",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 74561.0,
+          "payment_received_ntd": 4000.0
+        },
+        {
+          "statement_month": "2005-05",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 72666.0,
+          "payment_received_ntd": 7500.0
+        },
+        {
+          "statement_month": "2005-06",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 88476.0,
+          "payment_received_ntd": 2512.0
+        },
+        {
+          "statement_month": "2005-07",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 91442.0,
+          "payment_received_ntd": 3500.0
+        },
+        {
+          "statement_month": "2005-08",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 103182.0,
+          "payment_received_ntd": 20000.0
+        },
+        {
+          "statement_month": "2005-09",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 102157.0,
+          "payment_received_ntd": 5367.0
+        }
+      ]
+    }
+  },
+  "d364ca359b712b298c0bc75da966ac0137213e7c287cd9e89b652cc9428c1a2b": {
+    "source": "pre_cached_manifest_fallback",
+    "pdf_filename": "statement_ID_17333.pdf",
+    "statement": {
+      "account_id": 17333,
+      "credit_limit_ntd": 50000.0,
+      "borrower_profile": {
+        "SEX": 2,
+        "EDUCATION": 2,
+        "MARRIAGE": 1,
+        "AGE": 29
+      },
+      "monthly_rows": [
+        {
+          "statement_month": "2005-04",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 25844.0,
+          "payment_received_ntd": 2000.0
+        },
+        {
+          "statement_month": "2005-05",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 26365.0,
+          "payment_received_ntd": 2000.0
+        },
+        {
+          "statement_month": "2005-06",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 24654.0,
+          "payment_received_ntd": 2000.0
+        },
+        {
+          "statement_month": "2005-07",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 23122.0,
+          "payment_received_ntd": 2000.0
+        },
+        {
+          "statement_month": "2005-08",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 21466.0,
+          "payment_received_ntd": 2000.0
+        },
+        {
+          "statement_month": "2005-09",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 20103.0,
+          "payment_received_ntd": 2000.0
+        }
+      ]
+    }
+  },
+  "2eb4232ba6419795c1863f9a8e38295339a1c1d09f721b47f056a19c45ad9269": {
+    "source": "pre_cached_manifest_fallback",
+    "pdf_filename": "statement_ID_17516.pdf",
+    "statement": {
+      "account_id": 17516,
+      "credit_limit_ntd": 130000.0,
+      "borrower_profile": {
+        "SEX": 2,
+        "EDUCATION": 2,
+        "MARRIAGE": 1,
+        "AGE": 35
+      },
+      "monthly_rows": [
+        {
+          "statement_month": "2005-04",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 59601.0,
+          "payment_received_ntd": 3500.0
+        },
+        {
+          "statement_month": "2005-05",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 54677.0,
+          "payment_received_ntd": 10000.0
+        },
+        {
+          "statement_month": "2005-06",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 69208.0,
+          "payment_received_ntd": 3000.0
+        },
+        {
+          "statement_month": "2005-07",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 68158.0,
+          "payment_received_ntd": 3000.0
+        },
+        {
+          "statement_month": "2005-08",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 93349.0,
+          "payment_received_ntd": 3500.0
+        },
+        {
+          "statement_month": "2005-09",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 80713.0,
+          "payment_received_ntd": 28000.0
+        }
+      ]
+    }
+  },
+  "dd6d49e33520d0e6fb16b8478f14736fd08a22264ac2e60d4c4f1321d75c2436": {
+    "source": "pre_cached_manifest_fallback",
+    "pdf_filename": "statement_ID_17740.pdf",
+    "statement": {
+      "account_id": 17740,
+      "credit_limit_ntd": 110000.0,
+      "borrower_profile": {
+        "SEX": 2,
+        "EDUCATION": 1,
+        "MARRIAGE": 1,
+        "AGE": 55
+      },
+      "monthly_rows": [
+        {
+          "statement_month": "2005-04",
+          "activity_status": "PAID_IN_FULL",
+          "months_past_due": 0,
+          "billed_amount_ntd": 632.0,
+          "payment_received_ntd": 0.0
+        },
+        {
+          "statement_month": "2005-05",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 316.0,
+          "payment_received_ntd": 632.0
+        },
+        {
+          "statement_month": "2005-06",
+          "activity_status": "PAID_IN_FULL",
+          "months_past_due": 0,
+          "billed_amount_ntd": 632.0,
+          "payment_received_ntd": 0.0
+        },
+        {
+          "statement_month": "2005-07",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 2,
+          "billed_amount_ntd": 0.0,
+          "payment_received_ntd": 948.0
+        },
+        {
+          "statement_month": "2005-08",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 2,
+          "billed_amount_ntd": 316.0,
+          "payment_received_ntd": 0.0
+        },
+        {
+          "statement_month": "2005-09",
+          "activity_status": "PAID_IN_FULL",
+          "months_past_due": 0,
+          "billed_amount_ntd": 632.0,
+          "payment_received_ntd": 0.0
+        }
+      ]
+    }
+  },
+  "d915b802413d5b270e0de9e888acc2fcff6ce95c79d3243c1e9d679f1293f05e": {
+    "source": "pre_cached_manifest_fallback",
+    "pdf_filename": "statement_ID_17794.pdf",
+    "statement": {
+      "account_id": 17794,
+      "credit_limit_ntd": 160000.0,
+      "borrower_profile": {
+        "SEX": 2,
+        "EDUCATION": 2,
+        "MARRIAGE": 1,
+        "AGE": 51
+      },
+      "monthly_rows": [
+        {
+          "statement_month": "2005-04",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 78593.0,
+          "payment_received_ntd": 3000.0
+        },
+        {
+          "statement_month": "2005-05",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 2,
+          "billed_amount_ntd": 75255.0,
+          "payment_received_ntd": 5000.0
+        },
+        {
+          "statement_month": "2005-06",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 78087.0,
+          "payment_received_ntd": 0.0
+        },
+        {
+          "statement_month": "2005-07",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 69908.0,
+          "payment_received_ntd": 10000.0
+        },
+        {
+          "statement_month": "2005-08",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 67610.0,
+          "payment_received_ntd": 4000.0
+        },
+        {
+          "statement_month": "2005-09",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 2,
+          "billed_amount_ntd": 65312.0,
+          "payment_received_ntd": 4000.0
+        }
+      ]
+    }
+  },
+  "9968cbb64883d03c18c44dc59602bca70bb1dfa4406db2c17eb1d7582ad7ed27": {
+    "source": "pre_cached_manifest_fallback",
+    "pdf_filename": "statement_ID_19212.pdf",
+    "statement": {
+      "account_id": 19212,
+      "credit_limit_ntd": 230000.0,
+      "borrower_profile": {
+        "SEX": 2,
+        "EDUCATION": 1,
+        "MARRIAGE": 2,
+        "AGE": 29
+      },
+      "monthly_rows": [
+        {
+          "statement_month": "2005-04",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 1130.0,
+          "payment_received_ntd": 0.0
+        },
+        {
+          "statement_month": "2005-05",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 1130.0,
+          "payment_received_ntd": 0.0
+        },
+        {
+          "statement_month": "2005-06",
+          "activity_status": "PAID_IN_FULL",
+          "months_past_due": 0,
+          "billed_amount_ntd": 1130.0,
+          "payment_received_ntd": 0.0
+        },
+        {
+          "statement_month": "2005-07",
+          "activity_status": "PAID_IN_FULL",
+          "months_past_due": 0,
+          "billed_amount_ntd": 1129.0,
+          "payment_received_ntd": 1130.0
+        },
+        {
+          "statement_month": "2005-08",
+          "activity_status": "PAID_IN_FULL",
+          "months_past_due": 0,
+          "billed_amount_ntd": 162.0,
+          "payment_received_ntd": 1140.0
+        },
+        {
+          "statement_month": "2005-09",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 1,
+          "billed_amount_ntd": 0.0,
+          "payment_received_ntd": 162.0
+        }
+      ]
+    }
+  },
+  "e1661514c80a68f08bb9d7d7ca22c6e2b2883dfa53d6b9b191336bd9d4930875": {
+    "source": "pre_cached_manifest_fallback",
+    "pdf_filename": "statement_ID_20267.pdf",
+    "statement": {
+      "account_id": 20267,
+      "credit_limit_ntd": 20000.0,
+      "borrower_profile": {
+        "SEX": 2,
+        "EDUCATION": 3,
+        "MARRIAGE": 1,
+        "AGE": 58
+      },
+      "monthly_rows": [
+        {
+          "statement_month": "2005-04",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 12850.0,
+          "payment_received_ntd": 1000.0
+        },
+        {
+          "statement_month": "2005-05",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 12042.0,
+          "payment_received_ntd": 1000.0
+        },
+        {
+          "statement_month": "2005-06",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 2,
+          "billed_amount_ntd": 11227.0,
+          "payment_received_ntd": 1000.0
+        },
+        {
+          "statement_month": "2005-07",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 2,
+          "billed_amount_ntd": 11207.0,
+          "payment_received_ntd": 500.0
+        },
+        {
+          "statement_month": "2005-08",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 2,
+          "billed_amount_ntd": 10978.0,
+          "payment_received_ntd": 700.0
+        },
+        {
+          "statement_month": "2005-09",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 2,
+          "billed_amount_ntd": 8287.0,
+          "payment_received_ntd": 3000.0
+        }
+      ]
+    }
+  },
+  "cdbb5820b498658a0ed2b0102d83d59935b768930a7012230043b2053955cee7": {
+    "source": "pre_cached_manifest_fallback",
+    "pdf_filename": "statement_ID_22539.pdf",
+    "statement": {
+      "account_id": 22539,
+      "credit_limit_ntd": 300000.0,
+      "borrower_profile": {
+        "SEX": 2,
+        "EDUCATION": 1,
+        "MARRIAGE": 1,
+        "AGE": 31
+      },
+      "monthly_rows": [
+        {
+          "statement_month": "2005-04",
+          "activity_status": "PAID_IN_FULL",
+          "months_past_due": 0,
+          "billed_amount_ntd": 6781.0,
+          "payment_received_ntd": 8462.0
+        },
+        {
+          "statement_month": "2005-05",
+          "activity_status": "PAID_IN_FULL",
+          "months_past_due": 0,
+          "billed_amount_ntd": 856.0,
+          "payment_received_ntd": 6781.0
+        },
+        {
+          "statement_month": "2005-06",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 2,
+          "billed_amount_ntd": 4184.0,
+          "payment_received_ntd": 856.0
+        },
+        {
+          "statement_month": "2005-07",
+          "activity_status": "PAID_IN_FULL",
+          "months_past_due": 0,
+          "billed_amount_ntd": 27838.0,
+          "payment_received_ntd": 0.0
+        },
+        {
+          "statement_month": "2005-08",
+          "activity_status": "PAID_IN_FULL",
+          "months_past_due": 0,
+          "billed_amount_ntd": 2749.0,
+          "payment_received_ntd": 28773.0
+        },
+        {
+          "statement_month": "2005-09",
+          "activity_status": "PAID_IN_FULL",
+          "months_past_due": 0,
+          "billed_amount_ntd": 17641.0,
+          "payment_received_ntd": 2765.0
+        }
+      ]
+    }
+  },
+  "b3460bb38936b9969ec48d5ec2d6c3d004d83caba219ee5d4c7e6f11f6ada662": {
+    "source": "pre_cached_manifest_fallback",
+    "pdf_filename": "statement_ID_22694.pdf",
+    "statement": {
+      "account_id": 22694,
+      "credit_limit_ntd": 360000.0,
+      "borrower_profile": {
+        "SEX": 2,
+        "EDUCATION": 1,
+        "MARRIAGE": 2,
+        "AGE": 32
+      },
+      "monthly_rows": [
+        {
+          "statement_month": "2005-04",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 10503.0,
+          "payment_received_ntd": 5016.0
+        },
+        {
+          "statement_month": "2005-05",
+          "activity_status": "PAID_IN_FULL",
+          "months_past_due": 0,
+          "billed_amount_ntd": 15863.0,
+          "payment_received_ntd": 21.0
+        },
+        {
+          "statement_month": "2005-06",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 103046.0,
+          "payment_received_ntd": 15863.0
+        },
+        {
+          "statement_month": "2005-07",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 119028.0,
+          "payment_received_ntd": 2061.0
+        },
+        {
+          "statement_month": "2005-08",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 197204.0,
+          "payment_received_ntd": 4816.0
+        },
+        {
+          "statement_month": "2005-09",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 192160.0,
+          "payment_received_ntd": 20104.0
+        }
+      ]
+    }
+  },
+  "22d5321deb5b5bedbaab82465ec0da3018baf1b3e02faf2cb38aece5ae0f1007": {
+    "source": "pre_cached_manifest_fallback",
+    "pdf_filename": "statement_ID_24905.pdf",
+    "statement": {
+      "account_id": 24905,
+      "credit_limit_ntd": 160000.0,
+      "borrower_profile": {
+        "SEX": 1,
+        "EDUCATION": 1,
+        "MARRIAGE": 2,
+        "AGE": 31
+      },
+      "monthly_rows": [
+        {
+          "statement_month": "2005-04",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 114136.0,
+          "payment_received_ntd": 4161.0
+        },
+        {
+          "statement_month": "2005-05",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 111795.0,
+          "payment_received_ntd": 4145.0
+        },
+        {
+          "statement_month": "2005-06",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 111123.0,
+          "payment_received_ntd": 4005.0
+        },
+        {
+          "statement_month": "2005-07",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 107420.0,
+          "payment_received_ntd": 5489.0
+        },
+        {
+          "statement_month": "2005-08",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 110217.0,
+          "payment_received_ntd": 3899.0
+        },
+        {
+          "statement_month": "2005-09",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 108179.0,
+          "payment_received_ntd": 3866.0
+        }
+      ]
+    }
+  },
+  "df79bef219f279af8896c8f24e97961fb1b04fd1a369a10cf1955081bfde9855": {
+    "source": "pre_cached_manifest_fallback",
+    "pdf_filename": "statement_ID_26369.pdf",
+    "statement": {
+      "account_id": 26369,
+      "credit_limit_ntd": 40000.0,
+      "borrower_profile": {
+        "SEX": 2,
+        "EDUCATION": 3,
+        "MARRIAGE": 2,
+        "AGE": 43
+      },
+      "monthly_rows": [
+        {
+          "statement_month": "2005-04",
+          "activity_status": "NO_CONSUMPTION",
+          "months_past_due": 0,
+          "billed_amount_ntd": 0.0,
+          "payment_received_ntd": 0.0
+        },
+        {
+          "statement_month": "2005-05",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 0.0,
+          "payment_received_ntd": 0.0
+        },
+        {
+          "statement_month": "2005-06",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 17550.0,
+          "payment_received_ntd": 0.0
+        },
+        {
+          "statement_month": "2005-07",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 19085.0,
+          "payment_received_ntd": 1000.0
+        },
+        {
+          "statement_month": "2005-08",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 22072.0,
+          "payment_received_ntd": 1665.0
+        },
+        {
+          "statement_month": "2005-09",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 26449.0,
+          "payment_received_ntd": 1303.0
+        }
+      ]
+    }
+  },
+  "fdff8abae33b75c5aac47e2872df25420cb933a4ab6932f0cec5d8ebf47fcc04": {
+    "source": "pre_cached_manifest_fallback",
+    "pdf_filename": "statement_ID_27618.pdf",
+    "statement": {
+      "account_id": 27618,
+      "credit_limit_ntd": 30000.0,
+      "borrower_profile": {
+        "SEX": 2,
+        "EDUCATION": 2,
+        "MARRIAGE": 2,
+        "AGE": 22
+      },
+      "monthly_rows": [
+        {
+          "statement_month": "2005-04",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 8459.0,
+          "payment_received_ntd": 2000.0
+        },
+        {
+          "statement_month": "2005-05",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 6508.0,
+          "payment_received_ntd": 2000.0
+        },
+        {
+          "statement_month": "2005-06",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 7150.0,
+          "payment_received_ntd": 178.0
+        },
+        {
+          "statement_month": "2005-07",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 17003.0,
+          "payment_received_ntd": 2000.0
+        },
+        {
+          "statement_month": "2005-08",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 2,
+          "billed_amount_ntd": 17085.0,
+          "payment_received_ntd": 1396.0
+        },
+        {
+          "statement_month": "2005-09",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 1,
+          "billed_amount_ntd": 16549.0,
+          "payment_received_ntd": 1500.0
+        }
+      ]
+    }
+  },
+  "9bf982e47930a54edad274a1bde879a3a75b984bc3de6701daa414ac5ce9feeb": {
+    "source": "pre_cached_manifest_fallback",
+    "pdf_filename": "statement_ID_28194.pdf",
+    "statement": {
+      "account_id": 28194,
+      "credit_limit_ntd": 160000.0,
+      "borrower_profile": {
+        "SEX": 2,
+        "EDUCATION": 3,
+        "MARRIAGE": 1,
+        "AGE": 46
+      },
+      "monthly_rows": [
+        {
+          "statement_month": "2005-04",
+          "activity_status": "NO_CONSUMPTION",
+          "months_past_due": 0,
+          "billed_amount_ntd": 0.0,
+          "payment_received_ntd": 0.0
+        },
+        {
+          "statement_month": "2005-05",
+          "activity_status": "NO_CONSUMPTION",
+          "months_past_due": 0,
+          "billed_amount_ntd": 780.0,
+          "payment_received_ntd": 0.0
+        },
+        {
+          "statement_month": "2005-06",
+          "activity_status": "NO_CONSUMPTION",
+          "months_past_due": 0,
+          "billed_amount_ntd": -390.0,
+          "payment_received_ntd": 101170.0
+        },
+        {
+          "statement_month": "2005-07",
+          "activity_status": "NO_CONSUMPTION",
+          "months_past_due": 0,
+          "billed_amount_ntd": 0.0,
+          "payment_received_ntd": 0.0
+        },
+        {
+          "statement_month": "2005-08",
+          "activity_status": "NO_CONSUMPTION",
+          "months_past_due": 0,
+          "billed_amount_ntd": -520.0,
+          "payment_received_ntd": 2000.0
+        },
+        {
+          "statement_month": "2005-09",
+          "activity_status": "NO_CONSUMPTION",
+          "months_past_due": 0,
+          "billed_amount_ntd": -510.0,
+          "payment_received_ntd": 380.0
+        }
+      ]
+    }
+  },
+  "f188a9520371c27d7c9f7fa72e6e24c6fc3940c0bd9d7dd9028a8075cc18166f": {
+    "source": "pre_cached_manifest_fallback",
+    "pdf_filename": "statement_ID_28946.pdf",
+    "statement": {
+      "account_id": 28946,
+      "credit_limit_ntd": 250000.0,
+      "borrower_profile": {
+        "SEX": 2,
+        "EDUCATION": 3,
+        "MARRIAGE": 1,
+        "AGE": 43
+      },
+      "monthly_rows": [
+        {
+          "statement_month": "2005-04",
+          "activity_status": "NO_CONSUMPTION",
+          "months_past_due": 0,
+          "billed_amount_ntd": 428.0,
+          "payment_received_ntd": 278.0
+        },
+        {
+          "statement_month": "2005-05",
+          "activity_status": "NO_CONSUMPTION",
+          "months_past_due": 0,
+          "billed_amount_ntd": 278.0,
+          "payment_received_ntd": 428.0
+        },
+        {
+          "statement_month": "2005-06",
+          "activity_status": "NO_CONSUMPTION",
+          "months_past_due": 0,
+          "billed_amount_ntd": 278.0,
+          "payment_received_ntd": 278.0
+        },
+        {
+          "statement_month": "2005-07",
+          "activity_status": "NO_CONSUMPTION",
+          "months_past_due": 0,
+          "billed_amount_ntd": 278.0,
+          "payment_received_ntd": 278.0
+        },
+        {
+          "statement_month": "2005-08",
+          "activity_status": "NO_CONSUMPTION",
+          "months_past_due": 0,
+          "billed_amount_ntd": 278.0,
+          "payment_received_ntd": 278.0
+        },
+        {
+          "statement_month": "2005-09",
+          "activity_status": "NO_CONSUMPTION",
+          "months_past_due": 0,
+          "billed_amount_ntd": 278.0,
+          "payment_received_ntd": 278.0
+        }
+      ]
+    }
+  },
+  "effcd5898258aba89619dad5fb9dc362efcdc9d49eaf0da0b61f7f92fda8fa08": {
+    "source": "pre_cached_manifest_fallback",
+    "pdf_filename": "statement_ID_29383.pdf",
+    "statement": {
+      "account_id": 29383,
+      "credit_limit_ntd": 200000.0,
+      "borrower_profile": {
+        "SEX": 1,
+        "EDUCATION": 1,
+        "MARRIAGE": 1,
+        "AGE": 29
+      },
+      "monthly_rows": [
+        {
+          "statement_month": "2005-04",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 204122.0,
+          "payment_received_ntd": 0.0
+        },
+        {
+          "statement_month": "2005-05",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 197105.0,
+          "payment_received_ntd": 202317.0
+        },
+        {
+          "statement_month": "2005-06",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 194775.0,
+          "payment_received_ntd": 180000.0
+        },
+        {
+          "statement_month": "2005-07",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 195335.0,
+          "payment_received_ntd": 4100.0
+        },
+        {
+          "statement_month": "2005-08",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 2,
+          "billed_amount_ntd": 188778.0,
+          "payment_received_ntd": 8278.0
+        },
+        {
+          "statement_month": "2005-09",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 1,
+          "billed_amount_ntd": 199417.0,
+          "payment_received_ntd": 0.0
+        }
+      ]
+    }
+  },
+  "7d401b24792d215baa8ff2ca121b6ba8f7acdf0307b1361c645822b074dc012c": {
+    "source": "pre_cached_manifest_fallback",
+    "pdf_filename": "statement_ID_00012.pdf",
+    "statement": {
+      "account_id": 12,
+      "credit_limit_ntd": 100000.0,
+      "borrower_profile": {
+        "SEX": 2,
+        "EDUCATION": 1,
+        "MARRIAGE": 1,
+        "AGE": 36
+      },
+      "monthly_rows": [
+        {
+          "statement_month": "2005-04",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 3,
+          "billed_amount_ntd": 135538.0,
+          "payment_received_ntd": 34675.0
+        },
+        {
+          "statement_month": "2005-05",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 3,
+          "billed_amount_ntd": 31372.0,
+          "payment_received_ntd": 19704.0
+        },
+        {
+          "statement_month": "2005-06",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 115663.0,
+          "payment_received_ntd": 5972.0
+        },
+        {
+          "statement_month": "2005-07",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 2,
+          "billed_amount_ntd": 27013.0,
+          "payment_received_ntd": 23882.0
+        },
+        {
+          "statement_month": "2005-08",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 3,
+          "billed_amount_ntd": 86636.0,
+          "payment_received_ntd": 43627.0
+        },
+        {
+          "statement_month": "2005-09",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 123381.0,
+          "payment_received_ntd": 25203.0
+        }
+      ]
+    }
+  },
+  "31dc290318bc022da6ab06405e44a8ec36306cfda08c59af0e7c059f6d7fd090": {
+    "source": "pre_cached_manifest_fallback",
+    "pdf_filename": "statement_ID_00027.pdf",
+    "statement": {
+      "account_id": 27,
+      "credit_limit_ntd": 100000.0,
+      "borrower_profile": {
+        "SEX": 1,
+        "EDUCATION": 2,
+        "MARRIAGE": 2,
+        "AGE": 51
+      },
+      "monthly_rows": [
+        {
+          "statement_month": "2005-04",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 1,
+          "billed_amount_ntd": 106567.0,
+          "payment_received_ntd": 11000.0
+        },
+        {
+          "statement_month": "2005-05",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 1,
+          "billed_amount_ntd": 66833.0,
+          "payment_received_ntd": 40892.0
+        },
+        {
+          "statement_month": "2005-06",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 2,
+          "billed_amount_ntd": 27920.0,
+          "payment_received_ntd": 45124.0
+        },
+        {
+          "statement_month": "2005-07",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 149220.0,
+          "payment_received_ntd": 30106.0
+        },
+        {
+          "statement_month": "2005-08",
+          "activity_status": "NO_CONSUMPTION",
+          "months_past_due": 0,
+          "billed_amount_ntd": 84544.0,
+          "payment_received_ntd": 3358.0
+        },
+        {
+          "statement_month": "2005-09",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 54870.0,
+          "payment_received_ntd": 9324.0
+        }
+      ]
+    }
+  },
+  "802805cc512a9a51e472a4469acbd261c3561120a5acd609c2f26bd8f9d35816": {
+    "source": "pre_cached_manifest_fallback",
+    "pdf_filename": "statement_ID_00028.pdf",
+    "statement": {
+      "account_id": 28,
+      "credit_limit_ntd": 20000.0,
+      "borrower_profile": {
+        "SEX": 1,
+        "EDUCATION": 3,
+        "MARRIAGE": 1,
+        "AGE": 56
+      },
+      "monthly_rows": [
+        {
+          "statement_month": "2005-04",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 2275.0,
+          "payment_received_ntd": 40626.0
+        },
+        {
+          "statement_month": "2005-05",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 51583.0,
+          "payment_received_ntd": 37282.0
+        },
+        {
+          "statement_month": "2005-06",
+          "activity_status": "NO_CONSUMPTION",
+          "months_past_due": 0,
+          "billed_amount_ntd": 28922.0,
+          "payment_received_ntd": 41454.0
+        },
+        {
+          "statement_month": "2005-07",
+          "activity_status": "NO_CONSUMPTION",
+          "months_past_due": 0,
+          "billed_amount_ntd": 72685.0,
+          "payment_received_ntd": 6689.0
+        },
+        {
+          "statement_month": "2005-08",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 1,
+          "billed_amount_ntd": 40186.0,
+          "payment_received_ntd": 1938.0
+        },
+        {
+          "statement_month": "2005-09",
+          "activity_status": "PAID_IN_FULL",
+          "months_past_due": 0,
+          "billed_amount_ntd": 32488.0,
+          "payment_received_ntd": 15070.0
+        }
+      ]
+    }
+  },
+  "9da6a9a410c8178d48cd213bf5a699505325e5a4c617ac6f16baadc8ea5e5b37": {
+    "source": "pre_cached_manifest_fallback",
+    "pdf_filename": "statement_ID_00062.pdf",
+    "statement": {
+      "account_id": 62,
+      "credit_limit_ntd": 500000.0,
+      "borrower_profile": {
+        "SEX": 1,
+        "EDUCATION": 1,
+        "MARRIAGE": 2,
+        "AGE": 49
+      },
+      "monthly_rows": [
+        {
+          "statement_month": "2005-04",
+          "activity_status": "NO_CONSUMPTION",
+          "months_past_due": 0,
+          "billed_amount_ntd": 85562.0,
+          "payment_received_ntd": 15886.0
+        },
+        {
+          "statement_month": "2005-05",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 2,
+          "billed_amount_ntd": 111307.0,
+          "payment_received_ntd": 12484.0
+        },
+        {
+          "statement_month": "2005-06",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 2,
+          "billed_amount_ntd": 117327.0,
+          "payment_received_ntd": 37337.0
+        },
+        {
+          "statement_month": "2005-07",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 1,
+          "billed_amount_ntd": 93837.0,
+          "payment_received_ntd": 20846.0
+        },
+        {
+          "statement_month": "2005-08",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 2,
+          "billed_amount_ntd": 92617.0,
+          "payment_received_ntd": 22919.0
+        },
+        {
+          "statement_month": "2005-09",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 2,
+          "billed_amount_ntd": 83964.0,
+          "payment_received_ntd": 8896.0
+        }
+      ]
+    }
+  },
+  "6a05f24dc2e747e78d48a08036167989a4f1b6c143ad3d5d0edd627fbbf2e6e9": {
+    "source": "pre_cached_manifest_fallback",
+    "pdf_filename": "statement_ID_00070.pdf",
+    "statement": {
+      "account_id": 70,
+      "credit_limit_ntd": 20000.0,
+      "borrower_profile": {
+        "SEX": 2,
+        "EDUCATION": 3,
+        "MARRIAGE": 1,
+        "AGE": 55
+      },
+      "monthly_rows": [
+        {
+          "statement_month": "2005-04",
+          "activity_status": "NO_CONSUMPTION",
+          "months_past_due": 0,
+          "billed_amount_ntd": 46488.0,
+          "payment_received_ntd": 31073.0
+        },
+        {
+          "statement_month": "2005-05",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 1,
+          "billed_amount_ntd": 139160.0,
+          "payment_received_ntd": 25614.0
+        },
+        {
+          "statement_month": "2005-06",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 1,
+          "billed_amount_ntd": 45523.0,
+          "payment_received_ntd": 790.0
+        },
+        {
+          "statement_month": "2005-07",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 43345.0,
+          "payment_received_ntd": 6192.0
+        },
+        {
+          "statement_month": "2005-08",
+          "activity_status": "NO_CONSUMPTION",
+          "months_past_due": 0,
+          "billed_amount_ntd": 14070.0,
+          "payment_received_ntd": 31447.0
+        },
+        {
+          "statement_month": "2005-09",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": -339.0,
+          "payment_received_ntd": 13695.0
+        }
+      ]
+    }
+  },
+  "1eff791b0c05af464ca1426edfdbf6fa0f710fd75a8da14e6f5a247d117522fb": {
+    "source": "pre_cached_manifest_fallback",
+    "pdf_filename": "statement_ID_00138.pdf",
+    "statement": {
+      "account_id": 138,
+      "credit_limit_ntd": 500000.0,
+      "borrower_profile": {
+        "SEX": 2,
+        "EDUCATION": 1,
+        "MARRIAGE": 1,
+        "AGE": 23
+      },
+      "monthly_rows": [
+        {
+          "statement_month": "2005-04",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 90007.0,
+          "payment_received_ntd": 12231.0
+        },
+        {
+          "statement_month": "2005-05",
+          "activity_status": "REVOLVING_MIN_MET",
+          "months_past_due": 0,
+          "billed_amount_ntd": 127503.0,
+          "payment_received_ntd": 46748.0
+        },
+        {
+          "statement_month": "2005-06",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 3,
+          "billed_amount_ntd": 79460.0,
+          "payment_received_ntd": 41147.0
+        },
+        {
+          "statement_month": "2005-07",
+          "activity_status": "PAST_DUE",
+          "months_past_due": 1,
+          "billed_amount_ntd": 44093.0,
+          "payment_received_ntd": 5541.0
+        },
+        {
+          "statement_month": "2005-08",
+          "activity_status": "NO_CONSUMPTION",
+          "months_past_due": 0,
+          "billed_amount_ntd": 140395.0,
+          "payment_received_ntd": 28387.0
+        },
+        {
+          "statement_month": "2005-09",
+          "activity_status": "PAID_IN_FULL",
+          "months_past_due": 0,
+          "billed_amount_ntd": 67382.0,
+          "payment_received_ntd": 13172.0
+        }
+      ]
+    }
+  }
+}

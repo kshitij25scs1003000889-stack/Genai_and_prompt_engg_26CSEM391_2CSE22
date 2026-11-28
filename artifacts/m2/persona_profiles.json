@@ -1,0 +1,142 @@
+{
+  "0": {
+    "cluster_id": 0,
+    "borrower_count_train": 1868,
+    "population_share_train": 0.089,
+    "observed_train_default_rate": 0.6376,
+    "feature_means": {
+      "util_mean_6m": 0.6134,
+      "util_max_6m": 0.6809,
+      "util_latest": 0.6064,
+      "util_slope_6m": 0.0004,
+      "bill_slope_6m": 0.0004,
+      "pay_to_bill_mean_5m": 0.0831,
+      "pay_to_bill_min_5m": 0.004,
+      "overlimit_month_count": 0.56,
+      "delinq_month_count": 4.939,
+      "max_pay_delay_6m": 2.5953,
+      "delinq_streak_latest": 4.7987
+    },
+    "feature_medians": {
+      "util_mean_6m": 0.6852,
+      "util_max_6m": 0.7406,
+      "util_latest": 0.6567,
+      "util_slope_6m": -0.0067,
+      "bill_slope_6m": -0.0067,
+      "pay_to_bill_mean_5m": 0.0424,
+      "pay_to_bill_min_5m": 0.0,
+      "overlimit_month_count": 0.0,
+      "delinq_month_count": 5.0,
+      "max_pay_delay_6m": 2.0,
+      "delinq_streak_latest": 5.0
+    },
+    "persona_name": "Chronic & Multi-Month Delinquents",
+    "risk_tier": "High Behavioral Risk",
+    "persona_summary": "Borrowers exhibiting repeated payment delays (elevated max_pay_delay_6m and delinq_streak_latest) across the 6-month window."
+  },
+  "1": {
+    "cluster_id": 1,
+    "borrower_count_train": 5023,
+    "population_share_train": 0.2392,
+    "observed_train_default_rate": 0.1716,
+    "feature_means": {
+      "util_mean_6m": 0.0256,
+      "util_max_6m": 0.076,
+      "util_latest": 0.0356,
+      "util_slope_6m": 0.0021,
+      "bill_slope_6m": 0.0021,
+      "pay_to_bill_mean_5m": 1.025,
+      "pay_to_bill_min_5m": 0.9762,
+      "overlimit_month_count": 0.0006,
+      "delinq_month_count": 0.2164,
+      "max_pay_delay_6m": 0.2234,
+      "delinq_streak_latest": 0.2146
+    },
+    "feature_medians": {
+      "util_mean_6m": 0.0093,
+      "util_max_6m": 0.0266,
+      "util_latest": 0.0068,
+      "util_slope_6m": 0.0,
+      "bill_slope_6m": 0.0,
+      "pay_to_bill_mean_5m": 1.0,
+      "pay_to_bill_min_5m": 1.0,
+      "overlimit_month_count": 0.0,
+      "delinq_month_count": 0.0,
+      "max_pay_delay_6m": 0.0,
+      "delinq_streak_latest": 0.0
+    },
+    "persona_name": "Transactors & Low-Utilization Full Payers",
+    "risk_tier": "Low Behavioral Risk",
+    "persona_summary": "Cardholders who maintain low credit utilization and consistently settle prior statement balances on time."
+  },
+  "2": {
+    "cluster_id": 2,
+    "borrower_count_train": 10371,
+    "population_share_train": 0.4939,
+    "observed_train_default_rate": 0.1738,
+    "feature_means": {
+      "util_mean_6m": 0.4111,
+      "util_max_6m": 0.4972,
+      "util_latest": 0.4038,
+      "util_slope_6m": -0.0018,
+      "bill_slope_6m": -0.0018,
+      "pay_to_bill_mean_5m": 0.2703,
+      "pay_to_bill_min_5m": 0.0426,
+      "overlimit_month_count": 0.2144,
+      "delinq_month_count": 0.5485,
+      "max_pay_delay_6m": 0.6454,
+      "delinq_streak_latest": 0.172
+    },
+    "feature_medians": {
+      "util_mean_6m": 0.3414,
+      "util_max_6m": 0.4477,
+      "util_latest": 0.3219,
+      "util_slope_6m": -0.0001,
+      "bill_slope_6m": -0.0001,
+      "pay_to_bill_mean_5m": 0.0916,
+      "pay_to_bill_min_5m": 0.0345,
+      "overlimit_month_count": 0.0,
+      "delinq_month_count": 0.0,
+      "max_pay_delay_6m": 0.0,
+      "delinq_streak_latest": 0.0
+    },
+    "persona_name": "Recent Liquidity Shock & Rising Utilization",
+    "risk_tier": "Elevated Behavioral Risk",
+    "persona_summary": "Borrowers showing recent payment slippage or upward credit utilization velocity over the 6-month observation window."
+  },
+  "3": {
+    "cluster_id": 3,
+    "borrower_count_train": 3738,
+    "population_share_train": 0.178,
+    "observed_train_default_rate": 0.2113,
+    "feature_means": {
+      "util_mean_6m": 0.6157,
+      "util_max_6m": 0.9592,
+      "util_latest": 0.9143,
+      "util_slope_6m": 0.1302,
+      "bill_slope_6m": 0.1302,
+      "pay_to_bill_mean_5m": 0.2212,
+      "pay_to_bill_min_5m": 0.0525,
+      "overlimit_month_count": 0.6795,
+      "delinq_month_count": 0.3922,
+      "max_pay_delay_6m": 0.4559,
+      "delinq_streak_latest": 0.2905
+    },
+    "feature_medians": {
+      "util_mean_6m": 0.6447,
+      "util_max_6m": 0.9801,
+      "util_latest": 0.9541,
+      "util_slope_6m": 0.1181,
+      "bill_slope_6m": 0.1181,
+      "pay_to_bill_mean_5m": 0.0683,
+      "pay_to_bill_min_5m": 0.0342,
+      "overlimit_month_count": 0.0,
+      "delinq_month_count": 0.0,
+      "max_pay_delay_6m": 0.0,
+      "delinq_streak_latest": 0.0
+    },
+    "persona_name": "High-Utilization Revolving Borrowers",
+    "risk_tier": "Moderate-to-Elevated Behavioral Risk",
+    "persona_summary": "Active credit Revolvers carrying high monthly statement balances relative to their credit limit while meeting minimum or partial payments."
+  }
+}

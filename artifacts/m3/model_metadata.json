@@ -1,0 +1,73 @@
+{
+  "winning_model_family": "LightGBM",
+  "feature_stage": "Stage_C_Full_M1_M2",
+  "fairness_policy": "Option 2 (SEX and MARRIAGE excluded from active classifier splits)",
+  "feature_count": 37,
+  "feature_cols": [
+    "LIMIT_BAL",
+    "EDUCATION",
+    "AGE",
+    "PAY_1",
+    "PAY_2",
+    "PAY_3",
+    "PAY_4",
+    "PAY_5",
+    "PAY_6",
+    "BILL_AMT1",
+    "BILL_AMT2",
+    "BILL_AMT3",
+    "BILL_AMT4",
+    "BILL_AMT5",
+    "BILL_AMT6",
+    "PAY_AMT1",
+    "PAY_AMT2",
+    "PAY_AMT3",
+    "PAY_AMT4",
+    "PAY_AMT5",
+    "PAY_AMT6",
+    "util_mean_6m",
+    "util_max_6m",
+    "util_latest",
+    "util_slope_6m",
+    "bill_slope_6m",
+    "pay_to_bill_mean_5m",
+    "pay_to_bill_min_5m",
+    "overlimit_month_count",
+    "delinq_month_count",
+    "max_pay_delay_6m",
+    "delinq_streak_latest",
+    "cluster_id",
+    "cluster_prob_0",
+    "cluster_prob_1",
+    "cluster_prob_2",
+    "cluster_prob_3"
+  ],
+  "calibration_summary": {
+    "validation_brier_uncalibrated": 0.13225,
+    "validation_brier_platt_sigmoid": 0.13223,
+    "validation_brier_isotonic": 0.13028,
+    "selected_calibration_method": "isotonic",
+    "selected_validation_brier": 0.13028,
+    "platt_parameters": {
+      "a": 0.98351,
+      "b": -0.03535
+    },
+    "optimal_validation_f1_threshold": 0.255,
+    "optimal_validation_f1_score": 0.5529
+  },
+  "optimal_threshold": 0.255,
+  "validation_calibrated_metrics": {
+    "roc_auc": 0.7906,
+    "pr_auc": 0.5647,
+    "f1_score": 0.5529,
+    "brier_score": 0.1303,
+    "threshold_used": 0.255
+  },
+  "test_calibrated_metrics": {
+    "roc_auc": 0.7931,
+    "pr_auc": 0.56,
+    "f1_score": 0.5594,
+    "brier_score": 0.1309,
+    "threshold_used": 0.255
+  }
+}

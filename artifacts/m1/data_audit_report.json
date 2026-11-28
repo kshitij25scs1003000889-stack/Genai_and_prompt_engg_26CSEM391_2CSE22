@@ -1,0 +1,201 @@
+{
+  "step": "Step 1 - Raw UCI Ingestion, Cleaning & Stratified Split",
+  "seed": 42,
+  "cleaning_summary": {
+    "row_count": 30000,
+    "column_count": 25,
+    "null_count": 0,
+    "renamed_pay_0_to_pay_1": true,
+    "default_positive_count": 6636,
+    "default_positive_rate": 0.2212,
+    "education_cleaning": {
+      "raw_distribution": {
+        "2": 14030,
+        "1": 10585,
+        "3": 4917,
+        "5": 280,
+        "4": 123,
+        "6": 51,
+        "0": 14
+      },
+      "undocumented_0_5_6_mapped_to_4_count": 345,
+      "cleaned_distribution": {
+        "2": 14030,
+        "1": 10585,
+        "3": 4917,
+        "4": 468
+      }
+    },
+    "marriage_cleaning": {
+      "raw_distribution": {
+        "2": 15964,
+        "1": 13659,
+        "3": 323,
+        "0": 54
+      },
+      "undocumented_0_mapped_to_3_count": 54,
+      "cleaned_distribution": {
+        "2": 15964,
+        "1": 13659,
+        "3": 377
+      }
+    },
+    "pay_status_distribution": {
+      "PAY_1": {
+        "-2": 2759,
+        "-1": 5686,
+        "0": 14737,
+        "1": 3688,
+        "2": 2667,
+        "3": 322,
+        "4": 76,
+        "5": 26,
+        "6": 11,
+        "7": 9,
+        "8": 19
+      },
+      "PAY_2": {
+        "-2": 3782,
+        "-1": 6050,
+        "0": 15730,
+        "1": 28,
+        "2": 3927,
+        "3": 326,
+        "4": 99,
+        "5": 25,
+        "6": 12,
+        "7": 20,
+        "8": 1
+      },
+      "PAY_3": {
+        "-2": 4085,
+        "-1": 5938,
+        "0": 15764,
+        "1": 4,
+        "2": 3819,
+        "3": 240,
+        "4": 76,
+        "5": 21,
+        "6": 23,
+        "7": 27,
+        "8": 3
+      },
+      "PAY_4": {
+        "-2": 4348,
+        "-1": 5687,
+        "0": 16455,
+        "1": 2,
+        "2": 3159,
+        "3": 180,
+        "4": 69,
+        "5": 35,
+        "6": 5,
+        "7": 58,
+        "8": 2
+      },
+      "PAY_5": {
+        "-2": 4546,
+        "-1": 5539,
+        "0": 16947,
+        "2": 2626,
+        "3": 178,
+        "4": 84,
+        "5": 17,
+        "6": 4,
+        "7": 58,
+        "8": 1
+      },
+      "PAY_6": {
+        "-2": 4895,
+        "-1": 5740,
+        "0": 16286,
+        "2": 2766,
+        "3": 184,
+        "4": 49,
+        "5": 13,
+        "6": 19,
+        "7": 46,
+        "8": 2
+      }
+    },
+    "memory_usage_mb": 2.861
+  },
+  "duplicate_audit": {
+    "duplicate_id_count": 0,
+    "rows_sharing_identical_23_features_total": 108,
+    "redundant_duplicate_23_feature_rows_count": 56,
+    "redundant_duplicate_23_feature_and_target_count": 35,
+    "policy_decision": "All 30,000 unique-ID borrower rows are retained to preserve the canonical UCI 30,000-row benchmark size; exact duplicate feature counts are logged here prior to stratified splitting."
+  },
+  "splits": {
+    "train": {
+      "rows": 21000,
+      "cols": 25,
+      "default_count": 4645,
+      "default_rate": 0.22119,
+      "path": "data/processed/train_raw.parquet"
+    },
+    "val": {
+      "rows": 4500,
+      "cols": 25,
+      "default_count": 995,
+      "default_rate": 0.221111,
+      "path": "data/processed/val_raw.parquet"
+    },
+    "test": {
+      "rows": 4500,
+      "cols": 25,
+      "default_count": 996,
+      "default_rate": 0.221333,
+      "path": "data/processed/test_raw.parquet"
+    }
+  },
+  "step2_temporal_features": {
+    "engineered_feature_count": 11,
+    "engineered_feature_names": [
+      "util_mean_6m",
+      "util_max_6m",
+      "util_latest",
+      "util_slope_6m",
+      "bill_slope_6m",
+      "pay_to_bill_mean_5m",
+      "pay_to_bill_min_5m",
+      "overlimit_month_count",
+      "delinq_month_count",
+      "max_pay_delay_6m",
+      "delinq_streak_latest"
+    ],
+    "train_features_shape": [
+      21000,
+      36
+    ],
+    "val_features_shape": [
+      4500,
+      36
+    ],
+    "test_features_shape": [
+      4500,
+      36
+    ],
+    "payment_to_bill_lag_audit_on_train": {
+      "total_lagged_exact_matches_k_vs_k_plus_1": 14737,
+      "total_same_index_exact_matches_k_vs_k": 2164,
+      "lagged_to_same_index_match_ratio": 6.81,
+      "lag_verified": true,
+      "per_month_lagged_matches": {
+        "PAY_AMT1_vs_BILL_AMT2": 2809,
+        "PAY_AMT2_vs_BILL_AMT3": 2856,
+        "PAY_AMT3_vs_BILL_AMT4": 2834,
+        "PAY_AMT4_vs_BILL_AMT5": 3038,
+        "PAY_AMT5_vs_BILL_AMT6": 3200
+      },
+      "per_month_same_index_matches": {
+        "PAY_AMT1_vs_BILL_AMT1": 462,
+        "PAY_AMT2_vs_BILL_AMT2": 437,
+        "PAY_AMT3_vs_BILL_AMT3": 423,
+        "PAY_AMT4_vs_BILL_AMT4": 439,
+        "PAY_AMT5_vs_BILL_AMT5": 403
+      }
+    }
+  }
+}

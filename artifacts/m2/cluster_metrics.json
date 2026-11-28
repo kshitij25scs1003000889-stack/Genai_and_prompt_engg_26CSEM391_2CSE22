@@ -1,0 +1,133 @@
+{
+  "step": "Step 3 - Unsupervised Behavioural Clustering & Persona Mapping",
+  "seed": 42,
+  "features_used": [
+    "util_mean_6m",
+    "util_max_6m",
+    "util_latest",
+    "util_slope_6m",
+    "bill_slope_6m",
+    "pay_to_bill_mean_5m",
+    "pay_to_bill_min_5m",
+    "overlimit_month_count",
+    "delinq_month_count",
+    "max_pay_delay_6m",
+    "delinq_streak_latest"
+  ],
+  "selected_production_model": {
+    "algorithm": "KMeans",
+    "selected_k": 4,
+    "selection_rationale": "K-Means provides 100% deterministic out-of-sample .predict(row) for single borrowers in the Streamlit UI, soft distance-based cluster probabilities for M3, and high bootstrap Adjusted Rand Index (ARI) stability across training subsamples.",
+    "metrics": {
+      "algorithm": "KMeans",
+      "k": 4,
+      "silhouette_score": 0.4409,
+      "davies_bouldin_index": 0.8236,
+      "calinski_harabasz_index": 13488.18,
+      "bootstrap_ari_stability": 0.9809
+    }
+  },
+  "candidate_grid_results": [
+    {
+      "algorithm": "KMeans",
+      "k": 3,
+      "silhouette_score": 0.4124,
+      "davies_bouldin_index": 0.9194,
+      "calinski_harabasz_index": 11705.4,
+      "bootstrap_ari_stability": 0.9735
+    },
+    {
+      "algorithm": "GaussianMixture",
+      "k": 3,
+      "silhouette_score": 0.2941,
+      "davies_bouldin_index": 3.3365,
+      "calinski_harabasz_index": 3003.83,
+      "bootstrap_ari_stability": null
+    },
+    {
+      "algorithm": "KMeans",
+      "k": 4,
+      "silhouette_score": 0.4409,
+      "davies_bouldin_index": 0.8236,
+      "calinski_harabasz_index": 13488.18,
+      "bootstrap_ari_stability": 0.9809
+    },
+    {
+      "algorithm": "GaussianMixture",
+      "k": 4,
+      "silhouette_score": 0.1758,
+      "davies_bouldin_index": 2.8646,
+      "calinski_harabasz_index": 3094.29,
+      "bootstrap_ari_stability": null
+    },
+    {
+      "algorithm": "KMeans",
+      "k": 5,
+      "silhouette_score": 0.4426,
+      "davies_bouldin_index": 1.0003,
+      "calinski_harabasz_index": 12370.79,
+      "bootstrap_ari_stability": 0.901
+    },
+    {
+      "algorithm": "GaussianMixture",
+      "k": 5,
+      "silhouette_score": 0.2259,
+      "davies_bouldin_index": 2.8489,
+      "calinski_harabasz_index": 3154.15,
+      "bootstrap_ari_stability": null
+    },
+    {
+      "algorithm": "KMeans",
+      "k": 6,
+      "silhouette_score": 0.4127,
+      "davies_bouldin_index": 1.0151,
+      "calinski_harabasz_index": 11872.68,
+      "bootstrap_ari_stability": 0.9039
+    },
+    {
+      "algorithm": "GaussianMixture",
+      "k": 6,
+      "silhouette_score": 0.2365,
+      "davies_bouldin_index": 2.6139,
+      "calinski_harabasz_index": 3503.62,
+      "bootstrap_ari_stability": null
+    }
+  ],
+  "exploratory_density_clustering": {
+    "algorithm": "HDBSCAN(min_cluster_size=80)",
+    "subsample_rows": 5000,
+    "discovered_dense_clusters": 5,
+    "noise_outlier_fraction": 0.3234,
+    "production_deployment_decision": "Retained strictly for exploratory comparison (Trap #4): standard DBSCAN has no deterministic out-of-sample .predict(single_row) method and assigns extreme high-risk delinquent borrowers to noise (-1). Production pipeline deploys K-Means where every unseen borrower receives a deterministic cluster ID and soft-membership probability vector."
+  },
+  "discovered_personas_summary": {
+    "0": {
+      "persona_name": "Chronic & Multi-Month Delinquents",
+      "risk_tier": "High Behavioral Risk",
+      "borrower_count_train": 1868,
+      "population_share_train": 0.089,
+      "observed_train_default_rate": 0.6376
+    },
+    "1": {
+      "persona_name": "Transactors & Low-Utilization Full Payers",
+      "risk_tier": "Low Behavioral Risk",
+      "borrower_count_train": 5023,
+      "population_share_train": 0.2392,
+      "observed_train_default_rate": 0.1716
+    },
+    "2": {
+      "persona_name": "Recent Liquidity Shock & Rising Utilization",
+      "risk_tier": "Elevated Behavioral Risk",
+      "borrower_count_train": 10371,
+      "population_share_train": 0.4939,
+      "observed_train_default_rate": 0.1738
+    },
+    "3": {
+      "persona_name": "High-Utilization Revolving Borrowers",
+      "risk_tier": "Moderate-to-Elevated Behavioral Risk",
+      "borrower_count_train": 3738,
+      "population_share_train": 0.178,
+      "observed_train_default_rate": 0.2113
+    }
+  }
+}

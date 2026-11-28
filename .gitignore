@@ -1,0 +1,40 @@
+# ---------------------------------------------------------------------------
+# 1. Secrets & Environment Variables (NEVER COMMIT API KEYS!)
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+client_secret*.json
+
+# ---------------------------------------------------------------------------
+# 2. Python Virtual Environments & Bytecode Cache
+# ---------------------------------------------------------------------------
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---------------------------------------------------------------------------
+# 3. Large Raw Datasets & Intermediate Split Parquets (Reproducible via M1)
+# ---------------------------------------------------------------------------
+data/raw/*.csv
+data/raw/*.xls
+data/raw/*.xlsx
+data/raw/*.zip
+data/processed/*.parquet
+
+# ---------------------------------------------------------------------------
+# 4. OS & IDE Specific Files (Windows 11 & Fedora Linux KDE)
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+.directory
+.vscode/settings.json
